@@ -1,0 +1,3 @@
+Este projeto em Python é apenas para aprendizado, erros e acertos para que eu aprimore mais meu conhecimento na linguagem.
+A ideia é criar um painel de vendas completo para um vendedor, com login, senha, cadastro, SKU e etc...
+Sou novo na plataforma GIT, então se houver algum disclaimer, ou algo que possam me ajudar no projeto, me informem, conhecinmento nunca é demais!
